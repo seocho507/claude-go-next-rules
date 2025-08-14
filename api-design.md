@@ -674,7 +674,6 @@ app.get('/health', async (req, res) => {
   - Established error handling and performance optimization guidelines
 
 ### Version
-**Rules Version**: 1.0.0  
-**Last Updated**: 2024-01-15  
-**Next Review**: 2024-04-15  
+**Rules Version**: 1.2.0  
+**Last Updated**: 2025-08-14  
 **Compatibility**: REST APIs, OpenAPI 3.0+, HTTP/1.1 and HTTP/2

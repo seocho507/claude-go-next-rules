@@ -663,5 +663,6 @@ const mutation = useMutation({
 ---
 
 ## Version
-Rules Version: 1.0.0
-Compatible with: React 18+, Next.js 14+, TypeScript 5+
+**Rules Version**: 1.2.0  
+**Last Updated**: 2025-08-14  
+**Compatible with**: React 18+, Next.js 14+, TypeScript 5+

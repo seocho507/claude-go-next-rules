@@ -33,6 +33,5 @@
 *Note: This document contains only essential principles. See specific implementation guides for detailed patterns and examples.*
 
 ## Version
-**Rules Version**: 1.1.0  
-**Last Updated**: 2024-01-15  
-**Next Review**: 2024-04-15
+**Rules Version**: 1.2.0  
+**Last Updated**: 2025-08-14

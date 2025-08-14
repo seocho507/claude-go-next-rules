@@ -279,7 +279,6 @@ Warning signs of poor tests:
 ## Technology-Specific Implementations
 
 ### Frontend Testing
-### Frontend Testing
 - **Component Testing**: React Testing Library for user-centric tests
 - **Hook Testing**: Custom hook behavior validation
 - **Integration Testing**: Component interaction and API integration
@@ -306,7 +305,6 @@ Warning signs of poor tests:
   - Identified testing anti-patterns and smells
 
 ### Version
-**Rules Version**: 1.0.0  
-**Last Updated**: 2024-01-15  
-**Next Review**: 2024-04-15  
+**Rules Version**: 1.2.0  
+**Last Updated**: 2025-08-14  
 **Compatibility**: Technology agnostic, applies to all implementation stacks

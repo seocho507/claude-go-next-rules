@@ -771,5 +771,6 @@ logger.InfoContext(ctx, "user created",
 ```
 
 ## Version
-Rules Version: 1.0.0
-Compatible with: Go 1.21+, supports Clean Architecture, TDD, and modern Go features
+**Rules Version**: 1.2.0  
+**Last Updated**: 2025-08-14  
+**Compatible with**: Go 1.21+, Gin, GORM, Clean Architecture, TDD

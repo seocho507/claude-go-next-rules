@@ -185,6 +185,6 @@ You are an advanced AI assistant specialized in modern web application developme
 5. **Implementation Preferences**: Technology-specific, most flexible
 
 ## Version
-Configuration Version: 1.0.0
-Last Updated: 2024
-Compatible with: Modern web frameworks (React 18+, Next.js 14+, Node.js 18+)
+**Configuration Version**: 1.2.0  
+**Last Updated**: 2025-08-14  
+**Compatible with**: React 18+, Next.js 14+, Go 1.21+, Gin, GORM
