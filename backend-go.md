@@ -1,16 +1,34 @@
-# Go Backend Implementation Guide
+# Go Backend Development Guide
 
-> **Extends**: [Core Principles](./core-principles.md), [Architecture Patterns](./architecture-patterns.md)
+## Development Principles
 
-## Technology Specifications
+### Core Standards
+- **Clean Architecture**: Hexagonal architecture with clear layer separation
+- **Test-Driven Development**: Red-Green-Refactor cycle for all features
+- **Code Quality**: Maintainable, readable, idiomatic Go code
+- **Error Handling**: Explicit error handling with structured error types
+- **Performance**: Efficient algorithms, proper concurrency patterns
+
+### Technology Specifications
 **Language**: Go 1.21+  
-**Architecture**: Clean Hexagonal (see Architecture Patterns)  
-**Methodology**: TDD (see Core Principles)  
-**Approach**: Tidy First (see Core Principles)  
+**Architecture**: Clean Hexagonal Architecture  
+**Methodology**: Test-Driven Development  
+**Approach**: Tidy First (structure before behavior)  
 
-## Go-Specific Architecture Implementation
+## Clean Hexagonal Architecture
 
-> **Reference**: See [Architecture Patterns](./architecture-patterns.md) for architectural foundations
+### Architecture Overview
+```
+┌─────────────────────────────────────────────────────────┐
+│                    Infrastructure Layer                     │  ← HTTP, gRPC, Database
+│  ┌─────────────────────────────────────────────┐   │
+│  │                Application Layer                 │   │  ← Use Cases, Commands, Queries
+│  │  ┌─────────────────────────────────────┐  │   │
+│  │  │             Domain Layer              │  │   │  ← Business Logic, Entities
+│  │  └─────────────────────────────────────┘  │   │
+│  └─────────────────────────────────────────────┘   │
+└─────────────────────────────────────────────────────────┘
+```
 
 ### Layer Implementation in Go
 
@@ -338,9 +356,18 @@ func UserIDFromContext(ctx context.Context) (string, bool) {
 }
 ```
 
-## Go Testing Implementation
+## Testing in Go
 
-> **Reference**: See [Core Principles](./core-principles.md) for TDD fundamentals and [Testing Strategy](./testing-strategy.md) for comprehensive approaches
+### TDD Methodology
+1. **Red**: Write failing test that describes expected behavior
+2. **Green**: Write minimal Go code to make test pass
+3. **Refactor**: Improve code structure while keeping tests green
+
+### Go Testing Standards
+- **Unit Tests**: 90%+ coverage using `testing` package
+- **Integration Tests**: Real database/external service testing
+- **Benchmarks**: Performance testing with `go test -bench`
+- **Test Containers**: Isolated testing with Docker containers
 
 ### Go-Specific TDD Implementation
 

@@ -6,24 +6,21 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a development rules repository containing comprehensive coding standards and best practices for modern web application development. The repository consists of rule files that define conventions for different technology stacks and development phases.
 
-## Modular Rule System
+## Practical Rule System
 
-This repository follows a hierarchical, modular architecture designed for high cohesion within each module and low coupling between modules:
+This repository provides **self-contained, immediately actionable guides** for modern development:
 
-### Foundation Layer (Core Abstractions)
-- **[core-principles.md](./core-principles.md)**: Fundamental development principles that apply across all technology stacks
-- **[architecture-patterns.md](./architecture-patterns.md)**: Reusable architectural patterns and design solutions
+### Essential Foundation (Optional Reference)
+- **[core-principles.md](./core-principles.md)**: Essential development standards (minimal, focused)
 
-### Strategy Layer (Domain-Specific Methodologies)
-- **[testing-strategy.md](./testing-strategy.md)**: Comprehensive testing methodologies and quality assurance
-- **[api-implementation.md](./api-implementation.md)**: REST API design, implementation, and documentation standards
+### Complete Implementation Guides (Self-Contained)
+- **[frontend.md](./frontend.md)**: Complete React/Next.js/TypeScript development guide
+- **[backend-go.md](./backend-go.md)**: Complete Go backend development guide
+- **[api-design.md](./api-design.md)**: Complete REST API design and implementation guide
+- **[testing.md](./testing.md)**: Complete testing methodologies and practices guide
 
-### Implementation Layer (Technology-Specific Guides)
-- **[frontend.md](./frontend.md)**: React 18+, Next.js 14+, TypeScript implementation guide
-- **[backend-go.md](./backend-go.md)**: Go 1.21+ backend implementation with Clean Architecture
-
-### Configuration Layer (System Management)
-- **[claude-main.md](./claude-main.md)**: Central configuration and rule orchestration system
+### System Configuration
+- **[claude-main.md](./claude-main.md)**: Central configuration for Claude Code interactions
 
 ## Architectural Foundation
 
@@ -63,23 +60,23 @@ This repository follows a hierarchical, modular architecture designed for high c
 
 ## Rule Application Strategy
 
-### Hierarchical Application
+### Simple, Direct Usage
 ```
-1. Apply Core Principles (foundational standards)
-   ↓
-2. Select Architecture Patterns (design solutions)
-   ↓
-3. Follow Strategy Documents (domain methodologies)
-   ↓
-4. Implement Technology Guides (specific implementations)
+1. Choose the guide for your current task:
+   - Frontend work → frontend.md
+   - Backend work → backend-go.md  
+   - API design → api-design.md
+   - Testing → testing.md
+
+2. Everything you need is in that one file
+3. Optionally reference core-principles.md for clarification
 ```
 
-### Context-Driven Selection
-- **New Projects**: Start with [Core Principles](./core-principles.md) and [Architecture Patterns](./architecture-patterns.md)
-- **Frontend Development**: [Core Principles](./core-principles.md) → [Architecture Patterns](./architecture-patterns.md) → [Frontend Implementation](./frontend.md)
-- **Backend Development**: [Core Principles](./core-principles.md) → [Architecture Patterns](./architecture-patterns.md) → [Go Backend Implementation](./backend-go.md)
-- **API Development**: [Core Principles](./core-principles.md) → [Architecture Patterns](./architecture-patterns.md) → [API Implementation](./api-implementation.md)
-- **Testing Implementation**: [Core Principles](./core-principles.md) → [Testing Strategy](./testing-strategy.md) → Technology-specific guides
+### Benefits of This Approach
+- **No Navigation Complexity**: One file has everything you need
+- **Immediate Action**: Start coding right away
+- **Self-Contained**: Complete examples and patterns in each guide
+- **Fast Reference**: Quick answers without file hopping
 
 ## Quality Standards
 
@@ -126,17 +123,17 @@ This repository follows a hierarchical, modular architecture designed for high c
 ## Version Management
 
 ### Changelog
-- **v1.0.0** (2024-01-15): Initial modular rule system creation
-  - Established hierarchical modular architecture with high cohesion, low coupling
-  - Created foundation layer: core-principles.md and architecture-patterns.md
-  - Developed strategy layer: testing-strategy.md and api-implementation.md
-  - Restructured implementation guides: frontend.md and backend-go.md
-  - Redesigned claude-main.md as central orchestration system
-  - Implemented cross-reference system with clear dependency hierarchy
-  - Eliminated content duplication through modular design
+- **v1.1.0** (2024-01-15): Simplified to practical, self-contained guides
+  - Removed over-engineered architecture-patterns.md
+  - Made all implementation guides self-contained and immediately actionable
+  - Simplified core-principles.md to essential standards only
+  - Renamed files for clarity: testing-strategy.md → testing.md, api-implementation.md → api-design.md
+  - Eliminated complex cross-reference dependencies
+  - Optimized for developer experience and immediate usability
+- **v1.0.0** (2024-01-15): Initial modular rule system creation (over-engineered)
 
 ### Version
-**Rules Version**: 1.0.0  
+**Rules Version**: 1.1.0  
 **Last Updated**: 2024-01-15  
 **Next Review**: 2024-04-15  
 **Compatible with**: React 18+, Next.js 14+, Go 1.21+, TypeScript 5+

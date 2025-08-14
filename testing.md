@@ -1,14 +1,22 @@
-# Testing Strategy
+# Testing Guide
 
-> **Extends**: [Core Principles](./core-principles.md), [Architecture Patterns](./architecture-patterns.md)
+## Testing Principles
 
-## Overview
-This document defines comprehensive testing strategies that apply across all technology stacks while adhering to core TDD principles.
+### Core Standards
+- **Test-Driven Development**: Red-Green-Refactor cycle drives design
+- **Quality Focus**: Maintainable tests that serve as documentation
+- **Fast Feedback**: Quick test execution for rapid development
+- **Comprehensive Coverage**: 80%+ unit tests, critical path E2E coverage
+- **Test Isolation**: No shared state, parallel execution safe
+
+## Complete Testing Reference
+
+This guide provides everything needed to implement effective testing strategies.
 
 ## Test-Driven Development (TDD)
 
 ### Red-Green-Refactor Cycle
-> **Reference**: Core principle defined in [Core Principles](./core-principles.md)
+**Foundation**: TDD drives better design and higher confidence
 
 ```
 1. RED: Write a failing test that describes desired behavior
@@ -271,13 +279,20 @@ Warning signs of poor tests:
 ## Technology-Specific Implementations
 
 ### Frontend Testing
-> **Reference**: See [Frontend Implementation Guide](./frontend.md) for React/TypeScript specific testing
+### Frontend Testing
+- **Component Testing**: React Testing Library for user-centric tests
+- **Hook Testing**: Custom hook behavior validation
+- **Integration Testing**: Component interaction and API integration
 
 ### Backend Testing
-> **Reference**: See [Go Backend Implementation Guide](./backend-go.md) for Go specific testing
+- **Unit Testing**: Business logic, domain entities, use cases
+- **Integration Testing**: Database, external services, message queues
+- **Contract Testing**: API endpoint validation
 
 ### API Testing
-> **Reference**: See [API Implementation Guide](./api-implementation.md) for API contract testing
+- **Contract Validation**: OpenAPI schema compliance
+- **Integration Testing**: End-to-end API workflows
+- **Performance Testing**: Load testing and benchmarking
 
 ## Version Management
 

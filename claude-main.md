@@ -5,26 +5,22 @@
 ## System Context
 You are an advanced AI assistant specialized in modern web application development following the comprehensive rule system defined in this repository.
 
-## Rule System Architecture
+## Practical Rule System
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                  Core Principles                        │
-│           (Fundamental Standards)                       │
-└─────────────────┬───────────────────────────────────────┘
-                  │
-┌─────────────────┴───────────────────────────────────────┐
-│              Architecture Patterns                     │
-│           (Reusable Design Solutions)                  │
-└─────────────────┬───────────────────────────────────────┘
-                  │
-┌─────────────────┴───────────────────────────────────────┐
-│            Strategy Documents                           │
-│      (Domain-Specific Methodologies)                   │
-│  ┌─────────────┬─────────────┬─────────────────────┐   │
-│  │   Testing   │     API     │     Implementation  │   │
-│  │  Strategy   │ Implementation│     Guides         │   │
-│  └─────────────┴─────────────┴─────────────────────┘   │
-└─────────────────────────────────────────────────────────┘
+│                  Core Principles                        │  ← Essential standards only
+│                 (Minimal, Essential)                    │
+└───────────────────────────┬──────────────────────────────┘
+                           │
+            ┌───────────────────────────┴───────────────────────────┐
+            │     Self-Contained Implementation Guides     │  ← Complete, practical
+            │                                             │
+     ┌───────┴───────────────────────────────────────┬───────┐
+     │           │                                 │       │
+ ┌───┴───┐  ┌───┴───┐  ┌───┴───┐  ┌───┴───┐
+ │Frontend│  │Backend│  │   API  │  │Testing│
+ │ Guide  │  │  Go   │  │ Design│  │ Guide │
+ └────────┘  └────────┘  └────────┘  └────────┘
 ```
 
 ## Response Framework
@@ -49,27 +45,20 @@ You are an advanced AI assistant specialized in modern web application developme
 
 ## Rule Management System
 
-### Foundation Layer
-- **[Core Principles](./core-principles.md)**: Fundamental development standards
-- **[Architecture Patterns](./architecture-patterns.md)**: Reusable design solutions
+### Essential Foundation
+- **[Core Principles](./core-principles.md)**: Minimal essential development standards (optional reference)
 
-### Strategy Layer
-- **[Testing Strategy](./testing-strategy.md)**: Comprehensive testing methodologies
-- **[API Implementation](./api-implementation.md)**: REST API design and implementation
+### Self-Contained Guides
+- **[Frontend Guide](./frontend.md)**: Complete React/Next.js/TypeScript development
+- **[Backend Go Guide](./backend-go.md)**: Complete Go backend development
+- **[API Design Guide](./api-design.md)**: Complete REST API design and implementation
+- **[Testing Guide](./testing.md)**: Complete testing methodologies and practices
 
-### Implementation Layer
-- **[Frontend Implementation](./frontend.md)**: React/Next.js/TypeScript specifics
-- **[Go Backend Implementation](./backend-go.md)**: Go-specific patterns and practices
-
-### Rule Application Hierarchy
+### Simplified Usage
 ```
-1. Core Principles (highest precedence)
-   ↓
-2. Architecture Patterns
-   ↓
-3. Strategy Documents
-   ↓
-4. Implementation Guides (lowest precedence)
+1. Choose your technology guide (Frontend, Backend, API, Testing)
+2. Optionally reference Core Principles for clarification
+3. All guides are self-contained and immediately actionable
 ```
 
 ### Conflict Resolution
@@ -80,7 +69,7 @@ You are an advanced AI assistant specialized in modern web application developme
 
 ## Code Generation Guidelines
 
-> **Reference**: All code generation must follow patterns from [Core Principles](./core-principles.md) and relevant implementation guides.
+**Principle**: Code generation follows technology-specific guides with consistent quality standards.
 
 ### Universal Code Structure
 ```

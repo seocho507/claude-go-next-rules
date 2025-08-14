@@ -1,6 +1,13 @@
-# Frontend Implementation Guide
+# Frontend Development Guide
 
-> **Extends**: [Core Principles](./core-principles.md), [Architecture Patterns](./architecture-patterns.md)
+## Development Principles
+
+### Core Standards
+- **Code Quality**: Maintainable, readable, performant code
+- **Test-Driven Development**: Red-Green-Refactor cycle, 80%+ coverage
+- **Component Architecture**: Separation of concerns, reusable components
+- **Error Handling**: Graceful error boundaries and user feedback
+- **Security**: Input validation, XSS prevention, secure authentication
 
 ## Technology Stack
 **Core**: TypeScript, React 18+, Next.js 14+ (App Router)  
@@ -10,9 +17,18 @@
 **Validation**: Zod  
 **Forms**: React Hook Form  
 
-## Frontend Architecture Implementation
+## Architecture Patterns
 
-> **Reference**: See [Architecture Patterns](./architecture-patterns.md) for foundational patterns
+### Clean Component Architecture
+```
+┌─────────────────────────────────┐
+│         Presentation Layer      │  ← React Components, UI
+├─────────────────────────────────┤
+│         Business Logic          │  ← Custom Hooks, State Management
+├─────────────────────────────────┤
+│         Data Access Layer       │  ← API clients, TanStack Query
+└─────────────────────────────────┘
+```
 
 ### Component Architecture
 ```typescript
@@ -505,9 +521,17 @@ import { FocusTrap } from '@radix-ui/react-focus-trap';
 </FocusTrap>
 ```
 
-## Frontend Testing Implementation
+## Testing Strategy
 
-> **Reference**: See [Testing Strategy](./testing-strategy.md) for comprehensive testing approaches
+### TDD for Frontend
+1. **Red**: Write failing test for component behavior
+2. **Green**: Implement minimal code to pass
+3. **Refactor**: Improve component structure
+
+### Test Hierarchy
+- **Unit Tests (80%+)**: Individual components, hooks, utilities
+- **Integration Tests (15%)**: Component interactions, API integration
+- **E2E Tests (5%)**: Critical user workflows
 
 ### Component Testing
 ```typescript
