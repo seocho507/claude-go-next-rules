@@ -1,4 +1,6 @@
-# Frontend Development Rules
+# Frontend Implementation Guide
+
+> **Extends**: [Core Principles](./core-principles.md), [Architecture Patterns](./architecture-patterns.md)
 
 ## Technology Stack
 **Core**: TypeScript, React 18+, Next.js 14+ (App Router)  
@@ -8,7 +10,9 @@
 **Validation**: Zod  
 **Forms**: React Hook Form  
 
-## Architecture Patterns
+## Frontend Architecture Implementation
+
+> **Reference**: See [Architecture Patterns](./architecture-patterns.md) for foundational patterns
 
 ### Component Architecture
 ```typescript
@@ -501,11 +505,13 @@ import { FocusTrap } from '@radix-ui/react-focus-trap';
 </FocusTrap>
 ```
 
-## Testing Approach
+## Frontend Testing Implementation
+
+> **Reference**: See [Testing Strategy](./testing-strategy.md) for comprehensive testing approaches
 
 ### Component Testing
 ```typescript
-// __tests__/component.test.tsx
+// Follows TDD principles from core-principles.md
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 

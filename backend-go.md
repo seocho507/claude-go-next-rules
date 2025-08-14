@@ -1,14 +1,18 @@
-# Go Backend Development Rules
+# Go Backend Implementation Guide
 
-## Core Principles
+> **Extends**: [Core Principles](./core-principles.md), [Architecture Patterns](./architecture-patterns.md)
+
+## Technology Specifications
 **Language**: Go 1.21+  
-**Architecture**: Clean Hexagonal (Ports & Adapters)  
-**Methodology**: TDD with Red-Green-Refactor cycle  
-**Approach**: Tidy First (structure before behavior)  
+**Architecture**: Clean Hexagonal (see Architecture Patterns)  
+**Methodology**: TDD (see Core Principles)  
+**Approach**: Tidy First (see Core Principles)  
 
-## Clean Hexagonal Architecture
+## Go-Specific Architecture Implementation
 
-### Layer Responsibilities
+> **Reference**: See [Architecture Patterns](./architecture-patterns.md) for architectural foundations
+
+### Layer Implementation in Go
 
 #### 1. Domain Layer (Core Business Logic)
 - **Entities**: Core business objects with business rules
@@ -334,9 +338,11 @@ func UserIDFromContext(ctx context.Context) (string, bool) {
 }
 ```
 
-## TDD Methodology
+## Go Testing Implementation
 
-### Red-Green-Refactor Cycle
+> **Reference**: See [Core Principles](./core-principles.md) for TDD fundamentals and [Testing Strategy](./testing-strategy.md) for comprehensive approaches
+
+### Go-Specific TDD Implementation
 
 #### 1. RED: Write Failing Test
 ```go
